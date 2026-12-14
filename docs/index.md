@@ -44,14 +44,14 @@ There is no transitive analysis: if `a.c` includes `b.h` and `b.h` includes
 
 ## Key flags
 
-| Flag | Meaning |
-|---|---|
-| `--mode auto\|clang\|text` | Backend selection (default `auto`) |
-| `--compile-db PATH` | Point at a `compile_commands.json` |
-| `--exclude ".git,build"` | Comma-separated dir/glob excludes (empty string disables) |
-| `--dry-run` | Report changes without writing |
-| `--backup PATH` | Copy originals into this directory before editing |
-| `--verbose` | Debug logging |
+| Flag                       | Meaning                                                   |
+| -------------------------- | --------------------------------------------------------- |
+| `--mode auto\|clang\|text` | Backend selection (default `auto`)                        |
+| `--compile-db PATH`        | Point at a `compile_commands.json`                        |
+| `--exclude ".git,build"`   | Comma-separated dir/glob excludes (empty string disables) |
+| `--dry-run`                | Report changes without writing                            |
+| `--backup PATH`            | Copy originals into this directory before editing         |
+| `--verbose`                | Debug logging                                             |
 
 ## Next steps
 

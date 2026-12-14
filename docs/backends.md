@@ -42,10 +42,10 @@ never fails the run.
 
 Force one with `--mode clang` (errors if no compile database) or `--mode text`.
 
-| | clang | text |
-|---|---|---|
-| Needs `compile_commands.json` | yes | no |
-| Needs `clang-scan-deps` | yes | no |
-| Honors header search paths | yes | no |
-| Honors `#if` conditionals | yes | no |
-| Runs anywhere | no | yes |
+|                               | clang | text |
+| ----------------------------- | ----- | ---- |
+| Needs `compile_commands.json` | yes   | no   |
+| Needs `clang-scan-deps`       | yes   | no   |
+| Honors header search paths    | yes   | no   |
+| Honors `#if` conditionals     | yes   | no   |
+| Runs anywhere                 | no    | yes  |
